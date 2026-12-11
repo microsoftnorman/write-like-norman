@@ -2,6 +2,8 @@
 
 An agent skill for writing reports, updates, emails, and technical explanations in a natural voice. Lead with what happened, use concrete language, and keep the evidence intact.
 
+I use Copilot Fusion models when working with this skill.
+
 ## Install for GitHub Copilot
 
 ### Recommended: GitHub CLI
