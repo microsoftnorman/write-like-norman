@@ -5,7 +5,7 @@ An agent skill for writing reports, updates, emails, and technical explanations 
 ## Install for GitHub Copilot
 
 ```sh
-gh skill install microsoftnorman/writer write-like-norman --agent github-copilot --scope user
+gh skill install microsoftnorman/write-like-norman write-like-norman --agent github-copilot --scope user
 ```
 
 Then try: “Use Write Like Norman to edit this update. Keep the facts, quotes, and open questions.”
